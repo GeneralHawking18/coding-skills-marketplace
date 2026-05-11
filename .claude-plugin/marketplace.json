@@ -1,4 +1,8 @@
 {
+  "name": "ai-clean-arch-skills",
+  "owner": {
+    "name": "GeneralHawking18"
+  },
   "plugins": [
     {
       "name": "ai-clean-architecture",
