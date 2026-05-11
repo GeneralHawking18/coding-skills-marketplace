@@ -1,5 +1,5 @@
 ---
-name: ai-clean-architecture
+name: ai-clean-arch
 description: >
   BỘ QUY CHUẨN BẮT BUỘC cho AI Agent khi thiết kế và triển khai
   AI Feature-based Clean Architecture bằng Python và FastAPI.

@@ -1,13 +1,13 @@
 {
-  "name": "ai-clean-arch-skills",
+  "name": "coding-skills-marketplace",
   "owner": {
     "name": "GeneralHawking18"
   },
   "plugins": [
     {
-      "name": "ai-clean-architecture",
-      "description": "Clean architecture guidelines for AI agents",
-      "path": "."
+      "name": "coding-skills",
+      "description": "Coding skill set — Python/FastAPI Clean Architecture and more",
+      "source": "./"
     }
   ]
 }
