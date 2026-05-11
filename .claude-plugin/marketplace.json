@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    {
+      "name": "ai-clean-architecture",
+      "description": "Clean architecture guidelines for AI agents",
+      "path": "."
+    }
+  ]
+}
