@@ -1,17 +1,17 @@
-# ai-clean-architecture Plugin
+# coding-skills Plugin
 
-Clean architecture guidelines skill for Claude Code.
+Coding skill set for Claude Code. Currently hosts `ai-clean-arch` — a Python/FastAPI Clean Architecture ruleset for AI agents.
 
 ## Install on any account
 
 **Step 1 — Add the marketplace:**
 ```
-/plugin marketplace add GeneralHawking18/ai-clean-arch-skills
+/plugin marketplace add GeneralHawking18/coding-skills-marketplace
 ```
 
 **Step 2 — Install the plugin:**
 ```
-/plugin install ai-clean-architecture@ai-clean-arch-skills
+/plugin install coding-skills@coding-skills-marketplace
 ```
 
 **Step 3 — Reload plugins:**
@@ -24,14 +24,16 @@ Clean architecture guidelines skill for Claude Code.
 Once installed, invoke the skill in any Claude Code session:
 
 ```
-/ai-clean-architecture:ai-clean-architecture
+/coding-skills:ai-clean-arch
 ```
+
+It will also auto-trigger when the conversation matches the skill's description (Python/FastAPI, clean architecture, use cases, repositories, etc.).
 
 ## Update
 
 To get the latest version after pushing changes to GitHub:
 
 ```
-/plugin update ai-clean-architecture@ai-clean-arch-skills
+/plugin update coding-skills@coding-skills-marketplace
 /reload-plugins
 ```
