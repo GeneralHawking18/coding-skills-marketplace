@@ -1,5 +1,6 @@
 {
   "name": "coding-skills-marketplace",
+  "description": "Claude Code plugins with coding rules for AI agents, starting with Python/FastAPI Clean Architecture",
   "owner": {
     "name": "GeneralHawking18"
   },
